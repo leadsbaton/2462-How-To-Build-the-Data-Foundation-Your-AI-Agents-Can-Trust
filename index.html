@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Building Effective Agentic AI Applications</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white font-sans">
+
+  <!-- Navbar -->
+  <div id="navbar"></div>
+
+  <!-- Banner Images -->
+  <div class="max-w-5xl mx-auto mt-6">
+    <img src="assets/images/image130a.png" alt="Simpplr Banner" class="w-full">
+  </div>
+  <div class="max-w-5xl mx-auto mt-6">
+    <img src="assets/images/image130b.png" alt="Webinar Banner" class="w-full">
+  </div>
+
+  <!-- Title + Register -->
+  <div class="max-w-5xl mx-auto mt-12 text-center">
+    <button id="registerBtn"
+      class="mb-12 bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded font-semibold shadow">
+      REGISTER NOW
+    </button>
+  </div>
+
+  <!-- Main Content -->
+  <div class="max-w-5xl mx-auto text-gray-800 space-y-4 px-4">
+
+    <p>
+      Agentic AI is shifting enterprise AI from insight to action, enabling systems that can make
+      decisions and execute across workflows and enterprise systems to drive real business
+      outcomes.
+    </p>
+
+    <p>
+      Yet while <span class="font-semibold">62% of organizations are experimenting with AI agents, only a small percentage
+      have scaled them into production,</span> revealing a significant gap between interest and execution.
+    </p>
+
+    <p>
+      Closing that gap requires a more disciplined approach to building and operationalizing agentic
+      AI. It starts with the right data, governance, and architecture to support reliable, production-
+      ready systems that can operate across real-world enterprise workflows.
+    </p>
+
+    <p class="font-semibold text-gray-900 mt-6">Join Enterprise AI World for this special roundtable webinar to learn
+      how to:</p>
+    <ul class="list-disc list-inside space-y-2 text-gray-800">
+      <li>Identify what separates effective agentic AI from early-stage pilots</li>
+      <li>Design and orchestrate scalable agentic workflows</li>
+      <li>Build data foundations that enable reliable autonomous decisions</li>
+      <li>Implement governance and evaluation to drive measurable business impact</li>
+      <li>Apply agentic AI to automate real-world enterprise workflows and use cases</li>
+    </ul>
+
+    <p class="font-bold"> Save your seat to join this live discussion.</p>
+    
+    <p> 
+    Don't miss this live event on <span class="font-semibold">Tuesday, August 25th, 11:00 AM PT / 2:00 PM ET.</span>
+    </p>
+
+    <p class="mt-6">
+      <span id="registerText" class="text-red-600 font-bold cursor-pointer hover:underline">
+        Register Now
+      </span>
+      to attend the webinar <span class="font-semibold"> Building Effective Agentic AI Applications.</span>
+    </p>
+
+
+  </div>
+
+
+
+  <!-- Footer -->
+  <div id="footer" class="mt-12"></div>
+  <!-- JS -->
+  <script>
+    // Load navbar and footer
+    fetch('navbar.html')
+      .then(res => res.text())
+      .then(data => document.getElementById('navbar').innerHTML = data);
+
+    fetch('footer.html')
+      .then(res => res.text())
+      .then(data => document.getElementById('footer').innerHTML = data);
+
+    // Register actions
+    function goRegister() {
+      window.open('register.html', '_blank');
+    }
+
+    document.getElementById('registerBtn').addEventListener('click', goRegister);
+    document.getElementById('registerText').addEventListener('click', goRegister);
+  </script>
+
+</body>
+
+</html>
